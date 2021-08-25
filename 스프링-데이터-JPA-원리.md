@@ -9,5 +9,10 @@
   - Repository 안에 내가 작성한 코드가 없으므로 테스트를 작성할 필요도 없음. ㅎㅎ
 
 - 매직은 어떻게 이뤄지나?
-  - 시작은 @Import(JpaRepositoriesRegistrar.class)
+  - 시작은 @Import(JpaRepositoriesRegistrar.class) `<=@EnableJpaRepositories 안에 있음.'
   - 핵심은 ImportBeanDefinitionRegistrar 인터페이스
+
+- Bean을 등록하는 방법에는 어떤 것들이 있나?
+  - @Configuration -> @Bean으로 등록
+  - @Component
+  - registerBeanDefinitions
