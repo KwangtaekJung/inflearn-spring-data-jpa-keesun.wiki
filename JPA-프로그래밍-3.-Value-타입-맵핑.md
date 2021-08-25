@@ -49,17 +49,13 @@ public class Address {
 
 - 생성된 DB 확인
 ```
-    @Embedded
-    private Address address;
+springdata=# select * from account;
+ id | city | state | street | zip_code |         created         | office_city | office_state | office_street | office_zip_code | password | username | yes
+----+------+-------+--------+----------+-------------------------+-------------+--------------+---------------+-----------------+----------+----------+-----
+  1 |      |       |        |          | 2021-08-25 10:41:07.951 |             |              |               |                 | jpa      | keesun   |
+  2 |      |       |        |          | 2021-08-25 10:41:07.981 |             |              |               |                 | spring   | jung     |
+(2 rows)
 
-    @Embedded
-    @AttributeOverrides({
-            @AttributeOverride(name = "street", column = @Column(name = "office_street")),
-            @AttributeOverride(name = "city", column = @Column(name = "office_city")),
-            @AttributeOverride(name = "state", column = @Column(name = "office_state")),
-            @AttributeOverride(name = "zipCode", column = @Column(name = "office_zipCode"))
-    })
-    private Address officeAddress;
 ```
 
 
