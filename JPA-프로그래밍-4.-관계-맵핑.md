@@ -158,7 +158,7 @@ springdata=# select * from account_studies;
 - 양방향
   - FK 가지고 있는 쪽이 오너 따라서 기본값은 @ManyToOne 가지고 있는 쪽이 주인.
   - 주인이 아닌쪽(@OneToMany쪽)에서 mappedBy 사용해서 관계를 맺고 있는 필드를 설정해야 합니다.
-    - mappedBy를 설정하지 않으면 단방향 2개가 설정된 것일 뿐임.
+    - mappedBy를 설정하지 않으면 서로 연관 관계가 없는 단방향 2개가 설정된 것이다.
 
 - 양방향
   - @ManyToOne (이쪽이 주인)
@@ -213,8 +213,8 @@ public class AppRunner implements ApplicationRunner {
         Study study = new Study();
         study.setName("Spring Data JPA");
 
-        account.getStudies().add(study); // 이건 옵션 사항임.
-        study.setOwner(account);
+        account.getStudies().add(study); // 없어도 되지만 객체 관계를 생각했을 때 같이 설정함.
+        study.setOwner(account);  // 주인쪽에 설정해줘야 함.
 
         Session session = entityManager.unwrap(Session.class);
         session.save(account);
@@ -282,8 +282,8 @@ public class AppRunner implements ApplicationRunner {
         Study study = new Study();
         study.setName("Spring Data JPA");
 
-//        account.getStudies().add(study); // 이건 옵션 사항임.
-//        study.setOwner(account);
+//        account.getStudies().add(study); // 없어도 되지만 객체 관계를 생각했을 때 같이 설정함.
+//        study.setOwner(account);  // 주인쪽에 설정해줘야 함.
         account.addStudy(study);
 
         Session session = entityManager.unwrap(Session.class);
