@@ -8,7 +8,7 @@
 - 스프링 프레임워크 5.0부터 지원하는 Null 애노테이션 지원.
   - @NonNullApi, @NonNull, @Nullable.
     ```java
-    //package-info.java
+    //package-info.java (package-info.java 파일은 javadoc API 문서화 할 때 사용 된다.)
     @org.springframework.lang.NonNullApi  //패키지 내 모든 메서드, 파라미터, 리턴타입에 NonNull 적용
     package com.example.inflearnspringdatajpakeesun;
     ```
