@@ -47,5 +47,19 @@ public class Address {
     private Address officeAddress;
 ```
 
+- 생성된 DB 확인
+```
+    @Embedded
+    private Address address;
+
+    @Embedded
+    @AttributeOverrides({
+            @AttributeOverride(name = "street", column = @Column(name = "office_street")),
+            @AttributeOverride(name = "city", column = @Column(name = "office_city")),
+            @AttributeOverride(name = "state", column = @Column(name = "office_state")),
+            @AttributeOverride(name = "zipCode", column = @Column(name = "office_zipCode"))
+    })
+    private Address officeAddress;
+```
 
 
