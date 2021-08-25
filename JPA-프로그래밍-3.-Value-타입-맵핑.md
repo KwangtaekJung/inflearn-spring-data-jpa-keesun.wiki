@@ -32,8 +32,8 @@ public class Address {
 }
 ```
 ```java
-    // Account
-
+    // Account Entity
+...
     @Embedded
     private Address address;
 
