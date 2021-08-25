@@ -60,7 +60,7 @@ spring.jpa.properties.hibernate.format_sql=true
 logging.level.org.hibernate.SQL=debug
 
 #쿼리 파라미터를 보여준다. => 보기 불편하다. 외부 라이브러리 사용하자.p6spy
-#logging.level.org.hibernate.type=trace
+logging.level.org.hibernate.type.descriptor.sql=trace
 
 #application.properties 에 다음으로 설정이 가능하다.(기본설정이기 때문에 설정을 생략해도 된다)
 decorator.datasource.p6spy.enable-logging=true
