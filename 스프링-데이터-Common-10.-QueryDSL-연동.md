@@ -19,7 +19,9 @@ findByFirstNameIngoreCaseAndLastNameStartsWithIgnoreCase(String firstName, Strin
 
 - 연동 방법
   - 기본 리포지토리 커스터마이징 안 했을 때. (쉬움)  
-  - 기본 리포지토리 커스타마이징 했을 때. `<=SimpleJpaRepository 대신 QuerydslJpaRepository를 상속 받아서 사용하면 된다.`
+  - 기본 리포지토리 커스타마이징 했을 때.   
+    - `<=SimpleJpaRepository 대신 QuerydslJpaRepository를 상속 받아서 사용하면 된다.`
+    - (추가) deprecated되었다. 그냥 SimpleJpaRepository를 쓰면 됨.
 
 ***
 
