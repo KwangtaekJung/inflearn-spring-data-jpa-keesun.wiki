@@ -14,5 +14,5 @@
 
 - Bean을 등록하는 방법에는 어떤 것들이 있나?
   - @Configuration -> @Bean으로 등록
-  - @Component
+  - @Component  `<= 슬라이싱 테스트할때는 주입 받지 못할 수 있다.`
   - registerBeanDefinitions
