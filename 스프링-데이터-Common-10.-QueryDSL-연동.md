@@ -17,9 +17,11 @@ findByFirstNameIngoreCaseAndLastNameStartsWithIgnoreCase(String firstName, Strin
   - 인터페이스: QuerydslPredicateExecutor<T>
   - 구현체: QuerydslPredicateExecutor<T>
 
-연동 방법
-기본 리포지토리 커스터마이징 안 했을 때. (쉬움)
-기본 리포지토리 커스타마이징 했을 때. (해맬 수 있으나... 제가 있잖습니까)
+- 연동 방법
+  - 기본 리포지토리 커스터마이징 안 했을 때. (쉬움)  
+  - 기본 리포지토리 커스타마이징 했을 때. `<=SimpleJpaRepository 대신 QuerydslJpaRepository를 상속 받아서 사용하면 된다.`
+
+***
 
 의존성 추가
 ```xml
