@@ -19,5 +19,6 @@ class WebConfiguration {}
   - Payload 프로젝션
     - 요청으로 들어오는 데이터 중 일부만 바인딩 받아오기
     - @ProjectedPayload, @XBRead, @JsonPath
+    > @ReqyestBody, @ModelAttribue로 충분히 커버할 수 있을 듯...
   - 요청 쿼리 매개변수를 QueryDSLdml Predicate로 받아오기
     - ?firstname=Mr&lastname=White => Predicate
