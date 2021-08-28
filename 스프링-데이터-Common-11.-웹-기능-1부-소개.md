@@ -22,3 +22,4 @@ class WebConfiguration {}
     > @ReqyestBody, @ModelAttribue로 충분히 커버할 수 있을 듯...
   - 요청 쿼리 매개변수를 QueryDSLdml Predicate로 받아오기
     - ?firstname=Mr&lastname=White => Predicate
+    > 파라미터로 들어온 값들을 바로 쿼리에 사용하는 것은 위험할 수 있다.
