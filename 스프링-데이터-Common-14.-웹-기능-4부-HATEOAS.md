@@ -10,7 +10,7 @@
 			<artifactId>spring-boot-starter-hateoas</artifactId>
 		</dependency>
 ```
-``java
+```java
     @GetMapping("/posts")
     public PagedModel<EntityModel<Post>> getPosts(Pageable pageable, PagedResourcesAssembler<Post> assembler) {
         return assembler.toModel(postRepository.findAll(pageable));
