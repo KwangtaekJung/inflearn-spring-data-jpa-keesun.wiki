@@ -1,6 +1,6 @@
 #### Customize the Base Repository
 - https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#repositories.customize-base-repository
-- 설명이 변경됨. 하지만 기존 강의 내용에서 이미 설명된 것 같음.
+- 공식 문서 내용 변경됨. 하지만 기존 강의에서 이미 이런 변경 사항을 반영하고 있음.
 
 #### Querydsl 연동하는 방법 정리
 - 방법1. QuerydslPredicateExecutor을 추가로 상속 형태
