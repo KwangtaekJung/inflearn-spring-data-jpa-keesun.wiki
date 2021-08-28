@@ -76,29 +76,29 @@
 07 : 54
 - [[스프링 데이터 Common 15. 정리]]
 04 : 32
-- 스프링 데이터 JPA 1. JpaRepository
+- [[스프링 데이터 JPA 1. JpaRepository]]
 10 : 14
-- 스프링 데이터 JPA 2. JpaRepository.save() 메소드
+- [[스프링 데이터 JPA 2. JpaRepository.save() 메소드]]
 13 : 12
-- 스프링 데이터 JPA 3. JPA 쿼리 메소드
+- [[스프링 데이터 JPA 3. JPA 쿼리 메소드]]
 07 : 54
-- 스프링 데이터 JPA 4. Sort
+- [[스프링 데이터 JPA 4. Sort]]
 03 : 33
-- 스프링 데이터 JPA 5. Named Parameter와 SpEL
+- [[스프링 데이터 JPA 5. Named Parameter와 SpEL]]
 03 : 56
-- 스프링 데이터 JPA 6. Update 쿼리
+- [[스프링 데이터 JPA 6. Update 쿼리]]
 09 : 45
-- 스프링 데이터 JPA 7. EntityGraph
+- [[스프링 데이터 JPA 7. EntityGraph]]
 14 : 36
-- 스프링 데이터 JPA 8. Projection
+- [[스프링 데이터 JPA 8. Projection]]
 14 : 05
-- 스프링 데이터 JPA 9. Specifications
+- [[스프링 데이터 JPA 9. Specifications]]
 10 : 07
-- 스프링 데이터 JPA 10. Query by Example
+- [[스프링 데이터 JPA 10. Query by Example]]
 10 : 27
-- 스프링 데이터 JPA 11. 트랜잭션
+- [[스프링 데이터 JPA 11. 트랜잭션]]
 14 : 51
-- 스프링 데이터 JPA 12. Auditing
+- [[스프링 데이터 JPA 12. Auditing]]
 13 : 28
-- 스프링 데이터 JPA 마무리
+- [[스프링 데이터 JPA 마무리]]
 07 : 47
