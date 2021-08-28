@@ -66,15 +66,15 @@
 25 : 28
 - [[QueryDSL 연동 보강]]
 13 : 29
-- 스프링 데이터 Common 11. 웹 기능 1부 소개
+- [[스프링 데이터 Common 11. 웹 기능 1부 소개]]
 07 : 37
-- 스프링 데이터 Common 12. 웹 기능 2부 DomainClassConverter
+- [[스프링 데이터 Common 12. 웹 기능 2부 DomainClassConverter]]
 15 : 11
-- 스프링 데이터 Common 13. 웹 기능 3부 Pageable과 Sort
+- [[스프링 데이터 Common 13. 웹 기능 3부 Pageable과 Sort]]
 07 : 09
-- 스프링 데이터 Common 14. 웹 기능 4부 HATEOAS
+- [[스프링 데이터 Common 14. 웹 기능 4부 HATEOAS]]
 07 : 54
-- 스프링 데이터 Common 15. 정리
+- [[스프링 데이터 Common 15. 정리]]
 04 : 32
 - 스프링 데이터 JPA 1. JpaRepository
 10 : 14
