@@ -4,7 +4,7 @@
   - https://docs.spring.io/spring-framework/docs/current/javadoc-pi/org/springframework/core/convert/converter/Converter.html
  - Formatter도 들어 본 것 같은데... `<=포멧터는 string<->객체 간 변환만 가능하다.`
 
-- 기본적으로 스프링 웹 MVC의 웹 데이터 바인더가 string을 Long 타입으로 바인딩해줌.
+> 기본적으로 스프링 웹 MVC의 웹 데이터 바인더가 string을 Long 타입으로 바인딩해줌.
 ```java
   @GetMapping("/posts/{id}")
     public String getAPost(@PathVariable Long id) {
