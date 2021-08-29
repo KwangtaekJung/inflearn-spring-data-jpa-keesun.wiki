@@ -8,11 +8,11 @@
   - 쿼리를 최적화 할 수 있다. 가져오려는 애트리뷰트가 뭔지 알고 있으니까.
   - Java 8의 디폴트 메소드를 사용해서 연산을 할 수 있다.
 
-- Comment의 모든 컬럼을 가져온다.
-```java
+  - Comment로 조회하면 모든 컬럼을 가져온다.
+  ```java
     List<Comment> findByPost_Id(Long id);  //연관 관계인 Post의 Id로 조회 (Comment 테이블 만들때 post_id 컬럼으로 만들어 지기때문에 findByPost로는 하면 에러 발생함.)
-```
-```
+  ```
+  ```
     select
         comment0_.id as id1_1_,
         comment0_.best as best2_1_,
@@ -27,22 +27,22 @@
             on comment0_.post_id=post1_.id 
     where
         post1_.id=?
-```
-- 특정 컬럼만 가져온다.
-```java
-public interface CommentSummary {
+  ```
+  - 특정 컬럼만 가져온다. 쿼리 최적화한다.
+  ```java
+  public interface CommentSummary {
 
     String getComment();
 
     int getUp();
 
     int getDown();
-}
-```
-```java
+  }
+  ```
+  ```java
     List<CommentSummary> findByPost_Id(Long id);
-```
-```
+  ```
+  ```
     select
         comment0_.comment as col_0_0_,
         comment0_.up as col_1_0_,
@@ -54,13 +54,30 @@ public interface CommentSummary {
             on comment0_.post_id=post1_.id 
     where
         post1_.id=?
-```
+  ```
+  - 쿼리 최적화도 같이 하는 방법 (default 메소드 이용한다.)
+  ```java
+  public interface CommentSummary {
+
+    String getComment();
+
+    int getUp();
+
+    int getDown();
+
+    default String getVotes() {
+        return getUp() + " " + getDown();
+    }
+  }
+  ```
+
+
 
 - Open 프로젝션
   - @Value(SpEL)을 사용해서 연산을 할 수 있다. 스프링 빈의 메소드도 호출 가능.
   - 쿼리 최적화를 할 수 없다. SpEL을 엔티티 대상으로 사용하기 때문에.
-```java
-public interface CommentSummary {
+  ```java
+  public interface CommentSummary {
 
     String getComment();
 
@@ -70,9 +87,9 @@ public interface CommentSummary {
 
     @Value("#{target.up + ' '  + target.down}")
     String getVotes();
-}
-```
-```java
+  }
+  ```
+  ```java
     @Test
     public void getComment() {
         Post post = new Post();
@@ -90,9 +107,8 @@ public interface CommentSummary {
             System.out.println(c.getVotes());
         });
     }
-```
-> 이때는 쿼리 최적화가 되지 않는다.
-```
+  ```
+  ```
     select
         comment0_.id as id1_1_,
         comment0_.best as best2_1_,
@@ -107,28 +123,14 @@ public interface CommentSummary {
             on comment0_.post_id=post1_.id 
     where
         post1_.id=?
-```
-> 쿼리 최적화도 같이 하는 방법 (default 메소드 이용)
-```java
-public interface CommentSummary {
-
-    String getComment();
-
-    int getUp();
-
-    int getDown();
-
-    default String getVotes() {
-        return getUp() + " " + getDown();
-    }
-}
-```
-
+  ```
 
 #### 클래스 기반 프로젝션
 - 이것도 Open, Close 프로젝션 모두 있음.
 - DTO
 - 롬복 @Value로 코드 줄일 수 있음
+
+
 
 #### 다이나믹 프로젝션
 - 프로젝션 용 메소드 하나만 정의하고 실제 프로젝션 타입은 타입 인자로 전달하기.
