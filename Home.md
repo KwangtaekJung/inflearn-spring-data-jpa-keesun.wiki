@@ -88,7 +88,7 @@
 03 : 56
 - [[스프링 데이터 JPA 6. Update 쿼리]]
 09 : 45
-- [[스프링 데이터 JPA 7. EntityGraph]]
+- [[스프링 데이터 JPA 7. EntityGraph]] `<=추가 학습 필요`
 14 : 36
 - [[스프링 데이터 JPA 8. Projection]]
 14 : 05
