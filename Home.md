@@ -92,7 +92,7 @@
 14 : 36
 - [[스프링 데이터 JPA 8. Projection]]
 14 : 05
-- [[스프링 데이터 JPA 9. Specifications]]
+- [[스프링 데이터 JPA 9. Specifications]] `<=추가 학습 필요`
 10 : 07
 - [[스프링 데이터 JPA 10. Query by Example]]
 10 : 27
