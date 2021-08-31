@@ -45,12 +45,15 @@ public class AccountAuditAware implements AuditorAware<Account> {
     @Override
     public Optional<Account> getCurrentAuditor() {
         System.out.println("looking for current user");
+        // 여기에 user 정보를 담아주는 코드를 추가하면 된다.
+        // Spring Security를 사용한다면 거기서 현재 user 정보를 읽어올 수도 있다.
         return Optional.empty();
     }
 }
 ```
 
 #### JPA의 라이프 사이클 이벤트
+Spring Data JPA이 Audit 기능을 이용하지 않고 좀 더 일반적을 방법으로 user 정보를 담는 방법임.  
 - https://docs.jboss.org/hibernate/orm/4.0/hem/en-US/html/listeners.html
 - @PrePersist
 - @PreUpdate
