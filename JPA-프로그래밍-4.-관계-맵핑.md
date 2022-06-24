@@ -1,4 +1,4 @@
-### JPA 프로그래밍: 1대다 맵핑
+## JPA 프로그래밍: 1대다 맵핑
  
 - 관계에는 항상 두 엔티티가 존재 합니다.
   - 둘 중 하나는 그 관계의 주인(owning)이고
@@ -8,6 +8,7 @@
 - 단방향에서의 관계의 주인은 명확합니다.
   - 관계를 정의한 쪽이 그 관계의 주인입니다.
 
+## 단방향 @ManyToOne
 - 단방향 @ManyToOne
   - 기본값은 FK 생성
 ```java
@@ -77,7 +78,7 @@ springdata=# select * from study;
 
 ```
 
-
+## 단방향 @OneToMany
 - 단방향 @OneToMany
   - 기본값은 조인 테이블 생성
 ```java
@@ -155,7 +156,53 @@ springdata=# select * from account_studies;
 > 여기서 생성된 account_studies 테이블은 수작업으로 `drop table account_studies;` 해줘야 한다.  
   `spring.jpa.hibernate.ddl-auto=create`로 설정하면 기존에 있던 테이블만 지우고 새로 만든다.
 
-- 양방향
+## 단방향 @OneToMany + @JoinColumn
+- 단방향 @OneToMany + @JoinColumn
+  - Account가 아닌 Study 테이블에 join column이 생성됨.
+  - 참고로, @JoinColumn에 name을 속성을 설정하지 않으면 `studies_id` 이름으로 컬럼이 생성됨.(naming 기본 전략?)
+```java
+public class Account {
+
+    @Id @GeneratedValue
+    private Long id;
+
+    @Column(nullable = false, unique = true)
+    private String username;
+
+    private String password;
+
+    @OneToMany
+    @JoinColumn(name = "account_id")
+    private Set<Study> studies = new HashSet<>();
+```
+```java
+@Entity
+@Getter @Setter
+public class Study {
+
+    @Id @GeneratedValue
+    private Long id;
+
+    private String name;
+```
+```
+    create table account (
+       id bigint not null,
+        password varchar(255),
+        username varchar(255) not null,
+        primary key (id)
+    )
+
+    create table study (
+       id bigint not null,
+        name varchar(255),
+        account_id bigint,
+        primary key (id)
+    )
+```
+
+
+## 양방향
   - FK 가지고 있는 쪽이 오너 따라서 기본값은 @ManyToOne 가지고 있는 쪽이 주인.
   - 주인이 아닌쪽(@OneToMany쪽)에서 mappedBy 사용해서 관계를 맺고 있는 필드를 설정해야 합니다.
     - mappedBy를 설정하지 않으면 서로 연관 관계가 없는 단방향 2개가 설정된 것이다.
