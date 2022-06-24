@@ -162,6 +162,7 @@ springdata=# select * from account_studies;
 
 - 양방향
   - @ManyToOne (이쪽이 주인)
+    - 기본값은 FK 생성
   - @OneToMany(mappedBy)
   - 주인한테 관계를 설정해야 DB에 반영이 됩니다.
     - 주인이 아닌 쪽에 설정하면 DB에 반영되지 않는다.
