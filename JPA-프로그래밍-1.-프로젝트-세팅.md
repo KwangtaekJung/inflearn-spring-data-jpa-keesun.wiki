@@ -67,6 +67,7 @@ springdata=# select * from account;
 #### 스프링 부트
 - 스프링 부트 v2.*
 - 스프링 프레임워크 v5.*
+<img src='https://user-images.githubusercontent.com/78452555/180367844-96d9357a-2b20-439b-a131-58020e0a4aca.png' width=700>
 
 #### 스프링 부트 스타터 JPA
 - JPA 프로그래밍에 필요한 의존성 추가
